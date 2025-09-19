@@ -1,0 +1,5 @@
+{
+  "OrganizationId": "YOUR_ORG_ID",
+  "DeveloperName": "YOUR EMBEDDED SERVICE DEPLOYMENT",
+  "Url": "https://YOURDOMAIN.sandbox.my.salesforce-scrt.com"
+}

@@ -1,0 +1,30 @@
+# Compiled binaries
+*.exe
+*.dll
+*.so
+*.dylib
+bin/
+
+# Go module cache
+vendor/
+
+# Test-related files
+*.test
+*.out
+
+# Editor/IDE specific files
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Log files and temporary data
+*.log
+tmp/
+
+.DS_Store
+
+#
+# my secrets and notes
+#
+default-chat-cfg.json
